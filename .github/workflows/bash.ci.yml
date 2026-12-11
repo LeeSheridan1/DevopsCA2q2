@@ -3,7 +3,7 @@ name: devops ca2 bash CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [ BASH-CI ]
     paths:
       - '*.sh' # Only triggers if an Bash file is added or modified
 

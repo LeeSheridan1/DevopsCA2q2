@@ -5,7 +5,7 @@ on:
   push:
     branches: [ main ]
     paths:
-      - '*.bash' # Only triggers if an Bash file is added or modified
+      - '*.sh' # Only triggers if an Bash file is added or modified
 
 permissions:
   contents: read

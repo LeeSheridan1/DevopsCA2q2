@@ -1,0 +1,150 @@
+  506  ls
+  507  ssh -T gh:github.com
+  508  ssh -T git@github.com:LeeSheridan1
+  509  ssh -T git@github.com
+  510  git clone git@github.com:pearse1104/devopsCA2q1.git
+  511  ls
+  512  git clone git@github.com:LeeSheridan1/DevopsCA2q1.git
+  513  ls
+  514  cd devopsCA2q1/
+  515  ls
+  516  cd ..
+  517  cd DevopsCA2q1/
+  518  mkdir .github
+  519  mkdir .github/workloads
+  520  ls
+  521  ls -a
+  522  vi .github/workloads/cicd.yml
+  523  vi index.html
+  524  git add .
+  525  git commit -m "cicd V1 - fixed htm to html"
+  526  git push
+  527  ls -a
+  528  cd .github
+  529  ls -a
+  530  cd workloads
+  531  ls
+  532  cd ../..
+  533  git pull 
+  534  rm .github/workloads
+  535  cd .github
+  536  rm workloads
+  537  del workloads
+  538  bash --help
+  539  cd ..
+  540  git clone git@github.com:LeeSheridan1/DevopsCA2q1.git
+  541  ls 
+  542  cd ..
+  543  ls
+  544  git clone git@github.com:LeeSheridan1/DevopsCA2q1.git
+  545  cd ..
+  546  mkdir CA2_Devops
+  547  cd CA2_Devops/
+  548  git clone git@github.com:pearse1104/devopsCA2q1.git
+  549  ls
+  550  git clone git@github.com:LeeSheridan1/DevopsCA2q1.git
+  551  cd DevopsCA2q1/
+  552  mkdir .github
+  553  mkdir .github/workflow
+  554  vi .github/workflow/cicd.yml
+  555  vi index.html
+  556  ls
+  557  git add .
+  558  git commit -m "Added files"
+  559  git push
+  560  vi .github/workflow/cicd.yml
+  561  git add .
+  562  git commit -m "Fix yaml"
+  563  git push
+  564  mv .github/workflow .github/workflows
+  565  ls -a
+  566  cd .github
+  567  ls
+  568  git add .
+  569  git commit -m "Fix typo in workflows name"
+  570  git push
+  571  vi index.html
+  572  ls
+  573  cd ..
+  574  ls
+  575  vi index.html
+  576  vi .github/workflow/cicd.yml
+  577  vi .github/workflows/cicd.yml
+  578  git add .
+  579  git commit -m "Changed html file yaml should now work"
+  580  git push
+  581  whoami > Me.txt
+  582  cat whoami
+  583  vi Me.txt 
+  584  history 80 > History.txt
+  585  git add .
+  586  git commit -m "Txt files"
+  587  git push
+  588  cd ..
+  589  git clone git@github.com:pearse1104/devopsCA2q2.git
+  590  ls
+  591  git remote set url git@github.com:LeeSheridan1/DevopsCA2q2.git
+  592  git remote set url -u git@github.com:LeeSheridan1/DevopsCA2q2.git
+  593  git help
+  594  cd devopsCA2q2
+  595  git remote set url git@github.com:LeeSheridan1/DevopsCA2q2.git
+  596  git remote set-url git@github.com:LeeSheridan1/DevopsCA2q2.git
+  597  git remote set-url --push  git@github.com:LeeSheridan1/DevopsCA2q2.git
+  598  cd ..
+  599  git clone git@github.com:LeeSheridan1/DevopsCA2q2.git
+  600  cd DevopsCA2q2
+  601  vi index.html
+  602  vi hello.sh
+  603  chmod +x hello.sh
+  604  bash hello.sh
+  605  mkdir .github
+  606  mkdir .github/workflows
+  607  vi .github/workflows/bash.ci.yml
+  608  ls
+  609  git add .
+  610  git commit -m "Files with full yml"
+  611  git push
+  612  vi index.html
+  613  git add .
+  614  git commit -m "Changing HTML"
+  615  git push
+  616  vi hello.sh
+  617  git add .
+  618  git commmit -m "Change Bash"
+  619  git commit -m "Change Bash"
+  620  git push
+  621  vi hello.sh
+  622  git add .
+  623  git commit -m "Change Bash try 2"
+  624  git push
+  625  vi .github/workflows/bash.ci.yml
+  626  git add .
+  627  git commit -m "Changed .bash to .sh"
+  628  git push
+  629  vi index.html
+  630  git add .
+  631  git commit -m "Properly testing html"
+  632  git push
+  633  vi hello.sh
+  634  git add .
+  635  git commit -m "Should add action this time"
+  636  git push
+  637  vi .github/workflows/bash.ci.yml
+  638  git add .
+  639  git commit -m "YAML file branch change"
+  640  git push
+  641  git checkout -b BASH-CI
+  642  git branch
+  643  vi hello.sh
+  644  git add .
+  645  git commit -m "Branch test CI"
+  646  git push
+  647  git push --set-upstream origin BASH-CI
+  648  git checkout main
+  649  git merge BASH-CI
+  650  git add .
+  651  git commit -m "Merge test"
+  652  git push
+  653  whoami > Me.txt
+  654  ls
+  655  history 150 > History.txt
